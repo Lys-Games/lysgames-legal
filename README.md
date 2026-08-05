@@ -11,8 +11,15 @@ GitHub Pages does not serve private repositories on the free plan either way.
 
 | Page | URL |
 |---|---|
-| Index | https://lysandergg.github.io/lysgames-legal/ |
-| Jungly privacy policy | https://lysandergg.github.io/lysgames-legal/jungly/ |
+| Index | https://lys-games.github.io/lysgames-legal/ |
+| Jungly privacy policy | https://lys-games.github.io/lysgames-legal/jungly/ |
+
+This repository lives under the **lys-games** organisation on purpose. Hosted from a personal
+account whose user site has a custom domain, GitHub Pages 301-redirects every project site to
+that domain — which meant the policy resolved to a personal web address: a personal
+name the policy deliberately omits, over plain HTTP. Organisation sites do not inherit that
+custom domain, so the URLs above serve directly over HTTPS with no redirect. Do not move this
+repo back to a personal account.
 
 ## Play Console
 
